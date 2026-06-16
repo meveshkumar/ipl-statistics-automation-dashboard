@@ -76,6 +76,22 @@ Sample output is available at:
 outputs/ipl_statistics.xlsx
 ```
 
+## Excel Output Screenshots
+
+### Summary Sheet
+
+### Top Run Scorers
+![Top Run Scorers](Screenshot 2026-06-16 145819)
+
+### Top Wicket Takers
+![Top Wicket Takers](Screenshot 2026-06-16 145843)
+
+### Most fours players
+![Most fours players](Screenshot 2026-06-16 145902)
+
+### Most Sixes players
+![Most Sixes players](Screenshot 2026-06-16 145939)
+
 ## Data Source
 
 Statistics are fetched from Cricbuzz:
